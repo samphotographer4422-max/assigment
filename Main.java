@@ -55,7 +55,7 @@ public class Main {
         System.out.println("Data berhasil diperbarui!");
         System.out.println();
 
-        // Menampilkan kembali data yang diperbarui beserta status kelulusan
+        // Menampilkan kembali data yang diperbarui dan status kelulusan
         System.out.println("=== Data Mahasiswa ===");
         target.tampilkanInfoDenganStatus();
         System.out.println();
