@@ -13,7 +13,7 @@ public class Main {
                 "Sistem Informasi", 3.40);
         daftar[2] = new Mahasiswa("Citra Pujianti", "2440076",
                 "Teknik Informatika", 3.90);
-        daftar[3] = new Mahasiswa("Joni R", "2440062",
+        daftar[3] = new Mahasiswa("Joni Ridwan", "2440062",
                 "Teknik Industri", 3.00);
         daftar[4] = new Mahasiswa("Bulan Sutena", "2440042",
                 "Akuntansi", 3.20);
