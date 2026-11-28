@@ -38,7 +38,7 @@ public class Mahasiswa {
     }
 
     /**
-     * Setter IPK: jalur resmi untuk mengubah nilai ipk dari luar class.
+     * Setter IPK: untuk mengubah nilai ipk dari luar class.
      * IPK di luar rentang 0.00 sampai 4.00 ditolak agar data tetap valid.
      */
     public void setIpk(double ipk) {
@@ -70,8 +70,7 @@ public class Mahasiswa {
 
     /**
      * Method untuk menentukan predikat akademik berdasarkan IPK.
-     * Pengecekan dimulai dari batas tertinggi agar rentang tidak tumpang
-     * tindih.
+     * Pengecekan dimulai dari batas tertinggi agar rentang tidak double
      */
     public String hitungPredikat() {
         if (ipk >= 3.75) {
@@ -86,7 +85,7 @@ public class Mahasiswa {
     }
 
     /**
-     * Method untuk menampilkan data dasar mahasiswa (Soal 1).
+     * Method untuk menampilkan data dasar mahasiswa.
      * Locale.US dipakai agar IPK selalu tampil dengan titik, contoh 3.75.
      */
     public void tampilkanInfo() {
@@ -96,13 +95,13 @@ public class Mahasiswa {
         System.out.println("IPK: " + String.format(Locale.US, "%.2f", ipk));
     }
 
-    // Menampilkan data mahasiswa beserta status kelulusan (Soal 2)
+    // Menampilkan data mahasiswa beserta status kelulusan.
     public void tampilkanInfoDenganStatus() {
         tampilkanInfo();
         System.out.println("Status: " + cekKelulusan());
     }
 
-    // Menampilkan data mahasiswa beserta status dan predikat (Soal 3)
+    // Menampilkan data mahasiswa beserta status dan predikat
     public void tampilkanInfoLengkap() {
         tampilkanInfoDenganStatus();
         System.out.println("Predikat: " + hitungPredikat());
